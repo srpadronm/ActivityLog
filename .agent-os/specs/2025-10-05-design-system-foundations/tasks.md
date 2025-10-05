@@ -2,11 +2,11 @@
 
 ## Tasks
 
-- [ ] 1. Establish design token infrastructure
-  - [ ] 1.1 Outline typography ramp and spacing scale in collaboration with design
-  - [ ] 1.2 Implement the `DesignTokens` namespace with typography scale and spacing constants
-  - [ ] 1.3 Add SwiftUI previews and inline docs showing token usage across dynamic type sizes
-  - [ ] 1.4 Review token implementation with design/engineering stakeholders
+- [x] 1. Establish design token infrastructure
+  - [x] 1.1 Outline typography ramp and spacing scale in collaboration with design
+  - [x] 1.2 Implement the `DesignTokens` namespace with typography scale and spacing constants
+  - [x] 1.3 Add SwiftUI previews and inline docs showing token usage across dynamic type sizes
+  - [x] 1.4 Review token implementation with design/engineering stakeholders
 
 - [ ] 2. Build semantic color system
   - [ ] 2.1 Audit required color categories and light/dark use cases
